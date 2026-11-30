@@ -28,10 +28,14 @@
     height: 22px;
     border-top: 2px solid #ccc;
     border-bottom: 2px solid #ccc;
-    border-radius: 4px;
+    border-radius: 2px;
     background:
         linear-gradient(#ccc, #ccc) left top / 2px 30% no-repeat,
         linear-gradient(#ccc, #ccc) left bottom / 2px 30% no-repeat,
         linear-gradient(#ccc, #ccc) right top / 2px 30% no-repeat,
         linear-gradient(#ccc, #ccc) right bottom / 2px 30% no-repeat;
+}
+
+h1 {
+    -webkit-text-stroke: 3.5px;
 }

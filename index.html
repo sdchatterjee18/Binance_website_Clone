@@ -45,29 +45,44 @@
             <div class="h-[100%] flex-1 flex justify-between items-center ml-[100px]">
                 <i class="bi bi-search text-white text-[21px]"></i>
                 <div class="h-full w-auto flex gap-[10px] items-center">
-                    <div class="h-[47%] w-[58px] bg-[#333B47] rounded-[5px] flex justify-center items-center pt-[5px]">
+                    <div
+                        class="h-[47%] w-[58px] bg-[#333B47] rounded-[5px] flex justify-center items-center pt-[5px] cursor-pointer">
                         <p class="inline font-['Inter'] font-medium text-[12px] text-white">Log In</p>
                     </div>
-                    <div class="h-[47%] w-[70px] bg-[#fcd535] rounded-[5px] flex justify-center items-center pt-[5px]">
+                    <div
+                        class="h-[47%] w-[70px] bg-[#fcd535] rounded-[5px] flex justify-center items-center pt-[5px] cursor-pointer">
                         <p class="inline font-['Inter'] font-medium text-[12px] text-black">Sign Up</p>
                     </div>
                 </div>
-                <div class="download-box flex justify-center items-center">
+                <div class="download-box flex justify-center items-center cursor-pointer">
                     <i class="fa-solid fa-arrow-down text-white text-[10px]"></i>
                 </div>
-                <i class="bi bi-globe text-white text-[20px]"></i>
-                <i class="bx bx-moon bx-remove-padding text-white text-[20px]"></i>
+                <i class="bi bi-globe text-white text-[20px] cursor-pointer"></i>
+                <i class="bx bx-moon bx-remove-padding text-white text-[20px] cursor-pointer"></i>
             </div>
         </div>
-        <div class="flex h-auto w-full justify-between py-[55px] px-[85px]">
-            <div class="h-auto w-[40%]">
-                <h1 class="text-[60px] text-[1000] font-['Inter'] text-white leading-tight">
+        <div class="flex h-auto w-full justify-between py-[28px] px-[84px]">
+            <div class="h-auto w-[40%] pt-[29px]">
+                <h1 class="text-[64px] text-[1000] font-['Inter'] text-white leading-[1.2] tracking-[3px]">
                     <span class="text-[#fcd535]">337,906,825</span><br>USERS
                     REGISTERED<br>GLOBALLY
                 </h1>
             </div>
-            <div class="border border-white h-auto w-[40%]">
-
+            <div class=" h-fit w-[44%] bg-[#29313D] rounded-[20px] py-[13px] px-[24px]">
+                <div class="h-[40px] w-[100%] flex justify-between items-center ">
+                    <ul class="w-[75%] flex text-[#848E9C] font-semibold text-[15px] font-['Inter'] justify-between">
+                        <li class="cursor-pointer tab-btn" data-tab="popular">Popular</li>
+                        <li class="cursor-pointer tab-btn" data-tab="newListing">New Listing</li>
+                        <li class="cursor-pointer tab-btn" data-tab="stocks">Stocks</li>
+                        <li class="cursor-pointer tab-btn" data-tab="commodities">Commodities</li>
+                    </ul>
+                    <div
+                        class="h-full w-auto flex text-[13px] font-['Inter'] justify-right text-[#848E9C] items-center pt-[5px] pr-[3px] cursor-pointer">
+                        View All<i class="fa-solid fa-chevron-right pb-[5px] pl-[3px]"></i>
+                    </div>
+                </div>
+                <div id="data-container" class="w-full h-auto flex flex-col gap-[22px]">
+                </div>
             </div>
         </div>
     </div>
