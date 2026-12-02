@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://unpkg.com/heroicons@2.2.0/24/outline/index.js"></script>
 </head>
 
-<body>
-    <div class="h-[100vh] w-[100%] bg-[rgba(24,26,32,1)]">
+<body class="overflow-y-auto custom-scrollbar bg-[rgba(24,26,32,1)]">
+    <div class="h-auto w-[100%] bg-[rgba(24,26,32,1)] ">
         <div class="navbar box-border h-[68px] w-full flex pb-[2px] px-[24px]">
             <img src="./Images/logo.png" alt="Logo" class="h-[64px] w-[120px] ">
             <div class="menu flex items-center h-[100%] w-[61%] pl-[26px]">
@@ -20,25 +21,25 @@
                     <li>Buy Crypto</li>
                     <li>Markets</li>
                     <li>Trade
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>Futures
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>TradFi<div class="new-badge">New</div>
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>Earn
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>Square
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>Institutional
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                     <li>AI & more
-                        <i class="fa-solid fa-angle-down"></i>
+                        <i class="fa-solid fa-angle-down down"></i>
                     </li>
                 </ul>
             </div>
@@ -61,27 +62,108 @@
                 <i class="bx bx-moon bx-remove-padding text-white text-[20px] cursor-pointer"></i>
             </div>
         </div>
-        <div class="flex h-auto w-full justify-between py-[28px] px-[84px]">
-            <div class="h-auto w-[40%] pt-[29px]">
-                <h1 class="text-[64px] text-[1000] font-['Inter'] text-white leading-[1.2] tracking-[3px]">
-                    <span class="text-[#fcd535]">337,906,825</span><br>USERS
+        <div class="flex h-auto w-full justify-between py-[20px] px-[84px]">
+            <div class="h-auto w-[40%] pt-[40px]">
+                <h1 class="text-[64px] text-[1000] font-['Inter'] text-white leading-[1.2] tracking-[3px] mb-[5px]">
+                    <span class="text-[#F0B90B]">337,906,825</span><br>USERS
                     REGISTERED<br>GLOBALLY
                 </h1>
-            </div>
-            <div class=" h-fit w-[44%] bg-[#29313D] rounded-[20px] py-[13px] px-[24px]">
-                <div class="h-[40px] w-[100%] flex justify-between items-center ">
-                    <ul class="w-[75%] flex text-[#848E9C] font-semibold text-[15px] font-['Inter'] justify-between">
-                        <li class="cursor-pointer tab-btn" data-tab="popular">Popular</li>
-                        <li class="cursor-pointer tab-btn" data-tab="newListing">New Listing</li>
-                        <li class="cursor-pointer tab-btn" data-tab="stocks">Stocks</li>
-                        <li class="cursor-pointer tab-btn" data-tab="commodities">Commodities</li>
-                    </ul>
-                    <div
-                        class="h-full w-auto flex text-[13px] font-['Inter'] justify-right text-[#848E9C] items-center pt-[5px] pr-[3px] cursor-pointer">
-                        View All<i class="fa-solid fa-chevron-right pb-[5px] pl-[3px]"></i>
+                <h3 class="font-['Inter'] text-white font-semibold text-[22px]">FIU-IND Registered</h3>
+                <div class="h-auto w-[98%] flex justify-between items-center mt-[30px]">
+                    <div class="h-full w-auto flex justify-between items-center gap-[15px]">
+                        <img src="https://bin.bnbstatic.com/static/home/dark-left-web-tablet.svg">
+                        <p
+                            class="font-['Inter'] text-[15px] text-[#F0B90B] font-semibold leading-none text-center rotate-text">
+                            Customer Assets<br>$129,404,330,701</p>
+                        <img src="https://bin.bnbstatic.com/static/home/dark-left-web-tablet.svg" class="scale-x-[-1]">
+                    </div>
+                    <div class="h-full w-auto flex justify-between items-center gap-[10px]">
+                        <img src="https://bin.bnbstatic.com/static/home/dark-left-web-tablet.svg">
+                        <p
+                            class="font-['Inter'] text-[15px] text-[#F0B90B] font-semibold leading-none text-center     rotate-text">
+                            24H Trading Volume<br>$71,184,715,388</p>
+                        <img src="https://bin.bnbstatic.com/static/home/dark-left-web-tablet.svg" class="scale-x-[-1]">
                     </div>
                 </div>
-                <div id="data-container" class="w-full h-auto flex flex-col gap-[22px]">
+                <div class="h-auto w-full flex justify-between items-center pt-[63px]">
+                    <div
+                        class="w-[59%] h-[50px] p-[5px] relative overflow-hidden after:absolute after:inset-0 after:border after:border-gray-500 after:opacity-50 after:pointer-events-none after:rounded-[10px] hover:after:border-yellow-600">
+                        <input type="text" id="inputField"
+                            class="h-full w-full text-white bg-transparent outline-none caret-yellow-400 pl-[6px]">
+                        <div class="absolute left-[10px] top-1/2 -translate-y-1/2 h-[25px] w-full overflow-hidden pointer-events-none flex items-center pl-[5px] pt-[7px]"
+                            id="placeholder">
+                            <p id="text1" class="absolute top-0 text-gray-400 text-sm font-['Inter'] text-[14px]">
+                                Email/Phone number
+                            </p>
+
+                            <p id="text2" class="absolute top-full text-gray-400 text-sm font-['Inter'] text-[14px]">
+                                Industry-leading security
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-[38%] h-[50px] bg-[#fcd535] rounded-[8px] flex justify-center items-center">
+                        <p class="font-['Inter'] text-[15px]">Sign Up</p>
+                    </div>
+                </div>
+                <div class="h-[47px] w-[59%] flex mt-[20px]">
+                    <div
+                        class="h-full w-[48%] relative after:absolute after:inset-0 after:border-r after:border-gray-500 after:opacity-50 after:pointer-events-none flex">
+                        <div
+                            class="h-full w-[47px] relative overflow-hidden after:absolute after:inset-0 after:border after:border-gray-500 after:opacity-50  after:rounded-[10px] mr-[15px] flex justify-center items-center rounded-[10px] after:pointer-events-none cursor-pointer hover:after:border-transparent hover:bg-[#2B3139]">
+                            <img src="Images/google.png" class="h-[25px] w-[25px]">
+                        </div>
+                        <div
+                            class="h-full w-[47px] relative overflow-hidden after:absolute after:inset-0 after:border after:border-gray-500 after:opacity-50  after:rounded-[10px] flex justify-center items-center rounded-[10px] after:pointer-events-none cursor-pointer hover:after:border-transparent hover:bg-[#2B3139]">
+                            <i class="fa-brands fa-apple text-white text-[27px]"></i>
+                        </div>
+                    </div>
+                    <div class="h-full w-[50%]">
+                        <div
+                            class="h-full w-[47px] relative overflow-hidden after:absolute after:inset-0 after:border after:border-gray-500 after:opacity-50  after:rounded-[10px] ml-[25px] flex justify-center items-center cursor-pointer after:pointer-events-none hover:after:border-transparent hover:bg-[#2B3139] overflow-hidden rounded-[10px]">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="white" class="size-8">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 3.75 9.375v-4.5ZM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 0 1-1.125-1.125v-4.5ZM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 13.5 9.375v-4.5Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M6.75 6.75h.75v.75h-.75v-.75ZM6.75 16.5h.75v.75h-.75v-.75ZM16.5 6.75h.75v.75h-.75v-.75ZM13.5 13.5h.75v.75h-.75v-.75ZM13.5 19.5h.75v.75h-.75v-.75ZM19.5 13.5h.75v.75h-.75v-.75ZM19.5 19.5h.75v.75h-.75v-.75ZM16.5 16.5h.75v.75h-.75v-.75Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" h-fit w-[43%] flex flex-col gap-[15px]">
+                <div class="h-fit w-full bg-[#29313D] rounded-[20px] py-[16px] px-[24px]">
+                    <div class="h-[40px] w-[100%] flex justify-between items-center mb-[15px]">
+                        <ul
+                            class="w-[75%] flex text-[#848E9C] font-semibold text-[15px] font-['Inter'] justify-between">
+                            <li class="cursor-pointer tab-btn relative hover:text-white transition-colors"
+                                data-tab="popular" id="firstTab">Popular</li>
+                            <li class="cursor-pointer tab-btn relative hover:text-white transition-colors"
+                                data-tab="newListing">New Listing</li>
+                            <li class="cursor-pointer tab-btn relative hover:text-white transition-colors"
+                                data-tab="stocks">
+                                Stocks</li>
+                            <li class="cursor-pointer tab-btn relative hover:text-white transition-colors"
+                                data-tab="commodities">Commodities</li>
+                        </ul>
+                        <div
+                            class="h-full w-auto flex text-[13px] font-['Inter'] justify-right text-[#848E9C] items-center pt-[5px] pr-[3px] cursor-pointer hover:text-gray-300 transition-colors">
+                            View All<i class="fa-solid fa-chevron-right pb-[5px] pl-[3px]"></i>
+                        </div>
+                    </div>
+                    <div id="data-container" class="w-full h-auto flex flex-col gap-[20px]">
+                    </div>
+                </div>
+                <div class="h-fit w-full bg-[#29313D] rounded-[20px] py-[16px] px-[24px] flex flex-col gap-[19px]">
+                    <div class="flex justify-between items-center w-full h-auto">
+                        <p class="text-white font-semibold text-[15px] font-['Inter'] cursor-pointer">News</p>
+                        <p class="cursor-pointer text-[#848E9C] text-[13px] hover:text-gray-300 transition-colors">View
+                            All<i class="fa-solid fa-chevron-right pb-[5px] pl-[3px]"></i></p>
+                    </div>
+                    <div id="news-container" class="flex flex-col gap-[20px] pr-[26px]">
+
+                    </div>
                 </div>
             </div>
         </div>

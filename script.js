@@ -3,6 +3,11 @@ menu_items.forEach(function (item) {
     item.classList.add("font-semibold", "cursor-pointer");
 }
 )
+let menu_itemsi = document.querySelectorAll(".down");
+menu_itemsi.forEach(function (item) {
+    item.classList.add("cursor-pointer", "text-gray-400");
+}
+)
 
 const popular = [
     {
@@ -28,14 +33,14 @@ const popular = [
     },
     {
         name: "SPCXB",
-        description: "SpaceX(bStocks)",
+        description: "SpaceX (bStocks)",
         price: "$133.72",
         change: "+0.32%",
         icon: "https://bin.bnbstatic.com/image/admin_mgs_image_upload/20260611/7e8ad4e1-b452-4eca-b533-ef150ba92e0e.png"
     },
     {
         name: "NVDAB",
-        description: "NVIDIA(bStocks)",
+        description: "NVIDIA (bStocks)",
         price: "$151.23",
         change: "+1.29%",
         icon: "https://bin.bnbstatic.com/image/admin_mgs_image_upload/20260609/1a7dd0c6-e431-4ef3-a19f-4f9b8940712e.png"
@@ -115,7 +120,6 @@ const stocks = [
         icon: "https://bin.bnbstatic.com/static/stock/AMD.png"
     }
 ];
-
 const commodities = [
     {
         name: "NVDA",
@@ -132,6 +136,12 @@ const commodities = [
         icon: "https://bin.bnbstatic.com/static/stock/MU.png"
     }
 ];
+const news = [
+    "Anthropic Says Claude Found Flaws in Post-Quantum Encryption Standards, No Imminent Threat",
+    "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure",
+    "White-Hat Hacker Launders 598.5 BTC Worth $35.63 Million Through WabiSabi CoinJoin"
+]
+
 const tabsData = {
     "popular": popular,
     "newListing": newListing,
@@ -142,39 +152,41 @@ const tabButtons = document.querySelectorAll(".tab-btn");
 tabButtons.forEach(button => {
     button.addEventListener("click", function () {
         const selectedTab = this.dataset.tab;
+        tabButtons.forEach(item => item.classList.remove("active", "text-white"));
+        this.classList.add("active", "text-white");
         DisplayData(tabsData[selectedTab]);
     });
-
 });
+
 function DisplayData(array) {
     const container = document.getElementById("data-container");
     container.innerHTML = "";
     array.forEach(
         function (item) {
             const row = document.createElement("div");
-            row.classList.add("flex", "items-center", "relative");
+            row.classList.add("flex", "items-center", "relative", "cursor-pointer", "group");
 
             const details = document.createElement("div");
-            details.classList.add("h-full", "w-[47%]", "flex", "items-center", "gap-[5px]");
+            details.classList.add("h-full", "w-[49%]", "flex", "items-center", "gap-[5px]");
 
             const icon = document.createElement("img");
             icon.src = item.icon;
-            icon.classList.add("h-[27px]", "w-[27px]", "rounded-[50%]");
+            icon.classList.add("h-[28px]", "w-[28px]", "rounded-[50%]");
 
             const name = document.createElement("p");
             name.innerHTML = item.name;
-            name.classList.add("font-['Inter']", "text-white", "font-semibold", "text-[15px]");
+            name.classList.add("font-['Inter']", "text-white", "font-semibold", "text-[15px]", "ml-[2px]", "pt-[2px]", "group-hover:text-gray-400", "transition-colors");
 
             const description = document.createElement("p");
             description.innerHTML = item.description;
-            description.classList.add("font-['Inter']", "text-[#848E9C]", "text-[13px]");
+            description.classList.add("font-['Inter']", "text-[#848E9C]", "text-[13px]", "pt-[2px]");
 
             const priceHolder = document.createElement("div");
             priceHolder.classList.add("w-[20%]", "h-full", "ml-[26px]");
 
             const price = document.createElement("p");
             price.innerHTML = item.price;
-            price.classList.add("font-['Inter']", "text-white", "font-semibold", "text-[14px]", "text-right",);
+            price.classList.add("font-['Inter']", "text-white", "font-semibold", "text-[15px]", "text-right", "group-hover:text-gray-400", "transition-colors");
 
             const change = document.createElement("p");
             change.innerHTML = item.change;
@@ -196,4 +208,77 @@ function DisplayData(array) {
         }
     )
 }
+function displayNews(array) {
+    let newsContainer = document.getElementById("news-container");
+    array.forEach(
+        function (item, index) {
+            const row = document.createElement("div");
+            row.classList.add("h-fit", "w-full", "overflow-hidden", "flex", "justify-center", "items-center")
+
+            const news = document.createElement("p");
+            news.innerHTML = item;
+            news.classList.add("text-ellipsis", "overflow-hidden", "font-['Inter']", "text-gray-200", "text-[14px]", "cursor-pointer", "hover:text-gray-400", "transition-colors")
+            if (index === 0) {
+                news.classList.add("line-clamp-2");
+            }
+            else {
+                news.classList.add("whitespace-nowrap");
+            }
+            row.appendChild(news);
+            newsContainer.appendChild(row);
+        }
+    )
+}
 DisplayData(popular);
+displayNews(news);
+let firstTab = document.getElementById("firstTab");
+firstTab.classList.add("active", "text-white")
+
+const text = document.querySelectorAll(".rotate-text");
+
+text.forEach(function (item) {
+    item.addEventListener("mouseenter", function () {
+        item.classList.remove("animate");
+        void item.offsetWidth;
+        item.classList.add("animate");
+    });
+
+    item.addEventListener("mouseleave", function () {
+        item.classList.remove("animate");
+        void item.offsetWidth;
+        item.classList.add("animate");
+    });
+});
+
+
+const text1 = document.getElementById("text1");
+const text2 = document.getElementById("text2");
+
+let showingFirst = true;
+
+setInterval(function () {
+
+    if (showingFirst) {
+        text1.style.animation = "firstText 0.5s ease-in-out forwards";
+        text2.style.animation = "secondText 0.5s ease-in-out forwards";
+    }
+    else {
+        text1.style.animation = "secondText 0.5s ease-in-out forwards";
+        text2.style.animation = "firstText 0.5s ease-in-out forwards";
+    }
+
+    showingFirst = !showingFirst;
+
+}, 2000);
+
+const inputField = document.getElementById("inputField");
+const placeholderText = document.getElementById("placeholder");
+
+inputField.addEventListener("input", function () {
+    if (this.value.length > 0) {
+        placeholderText.style.display = "none";
+    }
+    else {
+        placeholderText.style.display = "block";
+    }
+});
