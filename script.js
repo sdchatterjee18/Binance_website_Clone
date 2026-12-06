@@ -139,7 +139,8 @@ const commodities = [
 const news = [
     "Anthropic Says Claude Found Flaws in Post-Quantum Encryption Standards, No Imminent Threat",
     "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure",
-    "White-Hat Hacker Launders 598.5 BTC Worth $35.63 Million Through WabiSabi CoinJoin"
+    "White-Hat Hacker Launders 598.5 BTC Worth $35.63 Million Through WabiSabi CoinJoin",
+    "Toshihiro Nagahama Says Japan May Consider Revising Joint Statement With BOJ"
 ]
 
 const tabsData = {
@@ -217,13 +218,14 @@ function displayNews(array) {
 
             const news = document.createElement("p");
             news.innerHTML = item;
-            news.classList.add("text-ellipsis", "overflow-hidden", "font-['Inter']", "text-gray-200", "text-[14px]", "cursor-pointer", "hover:text-gray-400", "transition-colors")
-            if (index === 0) {
-                news.classList.add("line-clamp-2");
-            }
-            else {
-                news.classList.add("whitespace-nowrap");
-            }
+            news.classList.add("text-ellipsis", "overflow-hidden", "font-['Inter']", "text-gray-200", "text-[14px]", "cursor-pointer", "hover:text-gray-400", "transition-colors");
+            news.classList.add("line-clamp-2");
+            // if (index === 0) {
+            //     news.classList.add("line-clamp-2");
+            // }
+            // else {
+            //     news.classList.add("whitespace-nowrap");
+            // }
             row.appendChild(news);
             newsContainer.appendChild(row);
         }
@@ -231,11 +233,10 @@ function displayNews(array) {
 }
 DisplayData(popular);
 displayNews(news);
+
 let firstTab = document.getElementById("firstTab");
 firstTab.classList.add("active", "text-white")
-
 const text = document.querySelectorAll(".rotate-text");
-
 text.forEach(function (item) {
     item.addEventListener("mouseenter", function () {
         item.classList.remove("animate");
@@ -250,14 +251,10 @@ text.forEach(function (item) {
     });
 });
 
-
 const text1 = document.getElementById("text1");
 const text2 = document.getElementById("text2");
-
 let showingFirst = true;
-
 setInterval(function () {
-
     if (showingFirst) {
         text1.style.animation = "firstText 0.5s ease-in-out forwards";
         text2.style.animation = "secondText 0.5s ease-in-out forwards";
@@ -266,9 +263,7 @@ setInterval(function () {
         text1.style.animation = "secondText 0.5s ease-in-out forwards";
         text2.style.animation = "firstText 0.5s ease-in-out forwards";
     }
-
     showingFirst = !showingFirst;
-
 }, 2000);
 
 const inputField = document.getElementById("inputField");
@@ -282,3 +277,16 @@ inputField.addEventListener("input", function () {
         placeholderText.style.display = "block";
     }
 });
+
+const images = [
+    "https://bin.bnbstatic.com/image/julia/homepage/mobile-dark-en.png",
+    "https://bin.bnbstatic.com/image/julia/new-homepage/download-desktop-dark-en.png"
+];
+const displayImage = document.getElementById("img-holder");
+const paragraphs = document.querySelectorAll("#display-img");
+paragraphs[0].addEventListener("click", function () {
+    displayImage.src = images[0];
+})
+paragraphs[1].addEventListener("click", function () {
+    displayImage.src = images[1];
+})
