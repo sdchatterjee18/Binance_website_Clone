@@ -113,3 +113,13 @@ h1 {
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
     background: #778294;
 }
+
+#display-img {
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+}
+
+#display-img.active {
+    border-bottom: 3px solid #fcd535;
+    color: white;
+}

@@ -284,6 +284,19 @@ const images = [
 ];
 const displayImage = document.getElementById("img-holder");
 const paragraphs = document.querySelectorAll("#display-img");
+paragraphs[0].classList.add("active");
+displayImage.src = images[0];
+
+paragraphs.forEach(function (paragraph, index) {
+    paragraph.addEventListener("click", function () {
+        paragraphs.forEach(function (item) {
+            item.classList.remove("active");
+            paragraph.classList.add("active");
+            displayImage.src = images[index]
+        })
+    })
+})
+
 paragraphs[0].addEventListener("click", function () {
     displayImage.src = images[0];
 })
